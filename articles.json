@@ -1,5 +1,68 @@
 [
     {
+        "title": "Trump admin health official Sara Brenner named acting head of FDA",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/trump-admin-health-official-sara-brenner-named-acting-head-of-fda/",
+        "published_at": "2026-12-01 00:37",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "China cements status as global leader in clinical trials",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/china-cements-status-as-global-leader-in-clinical-trials/",
+        "published_at": "2026-11-30 19:55",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Summit shares rebound with frontline lung cancer data",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+        "published_at": "2026-11-30 17:22",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
+        "published_at": "2026-11-30 17:05",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Candel plunges as FDA flags 'incomplete' data for prostate cancer drug",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/candel-plunges-as-fda-flags-incomplete-data-for-prostate-cancer-drug/",
+        "published_at": "2026-11-30 16:22",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Zenas reports Phase 2 miss in lupus, touts subgroup results",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/zenas-reports-ph2-miss-in-lupus-touts-subgroup-results/",
+        "published_at": "2026-11-30 16:18",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Biogen and METiS' LNP deal; Mixed results for Novartis in skin disease",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
+        "published_at": "2026-11-30 16:07",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
+        "published_at": "2026-11-30 16:04",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+        "published_at": "2026-11-30 15:40",
+        "category": "Mergers & Acquisitions"
+    },
+    {
         "title": "How Structure Therapeutics plans to break into the obesity pill market",
         "source": "Endpoints News",
         "url": "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market/",
@@ -161,34 +224,6 @@
         "category": "FDA & Regulatory"
     },
     {
-        "title": "FDA approves BridgeBio's rare disease drug for muscular dystrophy",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/fda-approves-bridgebio-rare-disease-drug-for-muscular-dystrophy/",
-        "published_at": "2026-11-23 19:13",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Optum Rx CEO bets people are ready to shop for their prescriptions",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/optum-rx-ceo-bets-people-are-ready-to-shop-for-their-prescriptions/",
-        "published_at": "2026-11-23 18:30",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Healthcare spending on AI surpasses other sectors, report says",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/healthcare-spending-on-ai-surpasses-other-sectors-report-says/",
-        "published_at": "2026-11-23 18:05",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Roche wins second FDA approval for breast cancer pill, opening up bigger market",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/roche-wins-second-fda-approval-for-breast-cancer-pill-opening-up-bigger-market/",
-        "published_at": "2026-11-23 17:44",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
         "title": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
@@ -196,45 +231,10 @@
         "category": "Mergers & Acquisitions"
     },
     {
-        "title": "House committee issues final report on US-China biotech race",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/house-committee-issues-final-report-on-us-china-biotech-race/",
-        "published_at": "2026-11-23 16:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Arcus stops Phase 3 study of CD73 inhibitor; Novartis' Leqvio eases heart event risk",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/arcus-stops-phase-3-study-of-cd73-inhibitor-novartis-leqvio-eases-heart-event-risk/",
-        "published_at": "2026-11-23 15:51",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
         "title": "Kymera eczema pill meets goals in mid-stage trial",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462/",
         "published_at": "2026-11-23 14:53",
         "category": "Clinical Trials"
-    },
-    {
-        "title": "Why today’s leading drug developers are fine-tuning open models on their own data",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/spons/why-todays-leading-drug-developers-are-fine-tuning-open-models-on-their-ow/875153/",
-        "published_at": "2026-11-23 10:00",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "FDA again turns back Capricor Duchenne cell therapy",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
-        "published_at": "2026-11-21 20:46",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Will the first approved psychedelic become a blockbuster?",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/race-first-psilocybin-blockbuster-compass-usona/875369/",
-        "published_at": "2026-11-20 19:53",
-        "category": "FDA & Regulatory"
     }
 ]
