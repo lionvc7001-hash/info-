@@ -1,5 +1,68 @@
 [
     {
+        "title": "How Luke Miels is driving dealmaking at GSK",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk/",
+        "published_at": "2026-12-02 17:01",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "BBOT's stock sinks on KRAS info; Boehringer, Gates Ventures lead new consortium",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium/",
+        "published_at": "2026-12-02 16:37",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Argenx, with new data, unlocks a second major drug franchise",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
+        "published_at": "2026-12-02 15:42",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Cancer specialist CatalYm reloads with $153M",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
+        "published_at": "2026-12-02 14:14",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Q&A: Chronicle Bio CEO Fidji Simo on tackling POTS, ME/CFS, long Covid",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/qa-chronicle-bio-ceo-fidji-simo-on-tackling-pots-me-cfs-long-covid/",
+        "published_at": "2026-12-02 14:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "CatalYm collects $153M for cancer cachexia competition with Pfizer",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/",
+        "published_at": "2026-12-02 12:00",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Alterome lines up $140M Series C as KRAS momentum builds",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds/",
+        "published_at": "2026-12-02 12:00",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Alterome banks $140M in search of a better KRAS drug",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
+        "published_at": "2026-12-02 12:00",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
+        "published_at": "2026-12-02 11:20",
+        "category": "Clinical Trials"
+    },
+    {
         "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
@@ -173,68 +236,5 @@
         "url": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
         "published_at": "2026-11-30 16:07",
         "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
-        "published_at": "2026-11-30 16:04",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
-        "published_at": "2026-11-30 15:40",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "How Structure Therapeutics plans to break into the obesity pill market",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market/",
-        "published_at": "2026-11-30 11:00",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
-        "published_at": "2026-11-25 16:26",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
-        "published_at": "2026-11-25 16:24",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
-        "published_at": "2026-11-25 15:55",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Bayer pulls blockbuster drug from Germany over pricing dispute",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/bayer-pulls-blockbuster-drug-from-germany-over-pricing-dispute/",
-        "published_at": "2026-11-25 15:51",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "GSK's autoimmune success; AbbVie drug gets expanded label for vitiligo",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/gsks-autoimmune-success-abbvie-drug-gets-expanded-label-for-vitiligo/",
-        "published_at": "2026-11-25 15:22",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "'Prof Oak' is now lending his expertise to Anthropic",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/prof-oak-is-now-lending-his-expertise-to-anthropic/",
-        "published_at": "2026-11-25 15:00",
-        "category": "Pharma & FDA Regulatory"
     }
 ]
