@@ -1,6 +1,132 @@
 [
     {
-        "title": "Trump admin health official Sara Brenner named acting head of FDA",
+        "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
+        "published_at": "2026-12-01 23:15",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
+        "published_at": "2026-12-01 19:22",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "DEA permanently eases virtual prescribing of controlled substances",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/dea-permanently-eases-virtual-prescribing-of-controlled-substances/",
+        "published_at": "2026-12-01 18:39",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Drug pricing protections are starting to show up in pharma licensing deals",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/drug-pricing-protections-are-starting-to-show-up-in-pharma-licensing-deals/",
+        "published_at": "2026-12-01 18:03",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+        "published_at": "2026-12-01 17:19",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Is AI care the new telehealth?",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/is-ai-care-the-new-telehealth/",
+        "published_at": "2026-12-01 17:17",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
+        "published_at": "2026-12-01 17:13",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+        "published_at": "2026-12-01 17:03",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Former BeOne exec builds new cancer biotech in up to $1.2B China deal",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/former-beone-exec-builds-new-cancer-biotech-in-up-to-1-2b-china-deal/",
+        "published_at": "2026-12-01 16:03",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Lilly's latest AI biotech deal; J&J's Icotyde performs well against Crohn's",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/lillys-latest-ai-biotech-deal-jjs-icotyde-performs-well-against-crohns/",
+        "published_at": "2026-12-01 15:35",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Roche bets big on NLRP3 inflammasome inhibitor for Alzheimer’s",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/roche-bets-big-on-nlrp3-inflammasome-inhibitor-for-alzheimers/",
+        "published_at": "2026-12-01 15:26",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Inside $22B voice AI startup ElevenLabs' push into healthcare",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/inside-22b-voice-ai-startup-elevenlabs-push-into-healthcare/",
+        "published_at": "2026-12-01 14:03",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "AbbVie shrugs off psychedelic's mixed results, plans Phase 3 trial",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/abbvie-shrugs-off-psychedelics-mixed-results-plans-phase-3-trial/",
+        "published_at": "2026-12-01 14:01",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Can an mRNA cancer vaccine cure a form of NSCLC? These researchers are putting it to a test",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/can-an-mrna-cancer-vaccine-cure-a-form-of-nsclc-these-researchers-are-putting-it-to-a-test/",
+        "published_at": "2026-12-01 14:00",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Pharming reports positive Phase 2 immunodeficiency trial data, eyes blockbuster potential",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/pharming-reports-positive-phase-2-immunodeficiency-trial-data-eyes-blockbuster-potential/",
+        "published_at": "2026-12-01 12:01",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "BioNTech, Takeda find R&D heads as Acadia names its fourth in four years",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/biontech-takeda-find-rd-heads-as-acadia-names-its-fourth-in-four-years/",
+        "published_at": "2026-12-01 12:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Biopharma layoffs are easing, but will it last?",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
+        "published_at": "2026-12-01 11:48",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Shionogi to buy out antifungal partner F2G for up to $1.55B",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/shionogi-to-buy-out-antifungal-partner-f2g-for-up-to-1-55b/",
+        "published_at": "2026-12-01 11:18",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Trump administration health official Sara Brenner named acting head of FDA",
         "source": "Endpoints News",
         "url": "https://endpoints.news/trump-admin-health-official-sara-brenner-named-acting-head-of-fda/",
         "published_at": "2026-12-01 00:37",
@@ -110,131 +236,5 @@
         "url": "https://endpoints.news/prof-oak-is-now-lending-his-expertise-to-anthropic/",
         "published_at": "2026-11-25 15:00",
         "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/",
-        "published_at": "2026-11-25 14:27",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Pharming pauses Ruconest production, warns of supply interruption",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/pharming-pauses-ruconest-production-warns-of-supply-interruption/",
-        "published_at": "2026-11-25 12:13",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
-        "published_at": "2026-11-25 12:02",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Cogent prepares for first commercial launch with GI tumor treatment",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/cogent-prepares-for-first-commercial-launch-with-gi-tumor-treatment/",
-        "published_at": "2026-11-24 21:54",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Drug labels must flag accelerated approval to patients, FDA says",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/drug-labels-must-flag-accelerated-approval-to-patients-fda-says/",
-        "published_at": "2026-11-24 18:58",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Sanofi makes a huge bet on life after Dupixent",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/sanofi-makes-a-huge-bet-on-life-after-dupixent/",
-        "published_at": "2026-11-24 18:31",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "FDA approves BridgeBio muscular dystrophy drug",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
-        "published_at": "2026-11-24 16:36",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Pharming eyes deals, awaits leniolisib readout as it looks for new CEO",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/pharming-eyes-deals-awaits-leniolisib-readout-as-it-looks-for-new-ceo/",
-        "published_at": "2026-11-24 16:20",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Consumers’ changing relationships with blood testing",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/consumers-changing-relationships-with-blood-testing/",
-        "published_at": "2026-11-24 16:11",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Kymera's historic $1.75B offering; DiaMedica's fetal growth restriction data",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/",
-        "published_at": "2026-11-24 16:11",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "#SABCS26: Novartis, J&J unveil breast cancer data from biotech buyouts",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/sabcs26-novartis-jj-unveil-breast-cancer-data-from-biotech-buyouts/",
-        "published_at": "2026-11-24 15:41",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
-        "published_at": "2026-11-24 15:36",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
-        "published_at": "2026-11-24 13:50",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
-        "published_at": "2026-11-24 08:20",
-        "category": "Vaccines & mRNA"
-    },
-    {
-        "title": "CMS reveals Medicare's negotiated drug prices for 2028",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/cms-reveals-medicares-negotiated-drug-prices-for-2028/",
-        "published_at": "2026-11-24 00:48",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Capricor says it will challenge FDA's rejection of Duchenne therapy",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/capricor-says-it-will-challenge-fdas-rejection-of-duchenne-therapy/",
-        "published_at": "2026-11-23 19:50",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
-        "published_at": "2026-11-23 16:17",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Kymera eczema pill meets goals in mid-stage trial",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462/",
-        "published_at": "2026-11-23 14:53",
-        "category": "Clinical Trials"
     }
 ]
