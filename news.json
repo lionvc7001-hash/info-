@@ -1,5 +1,61 @@
 [
     {
+        "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
+        "published_at": "2026-12-04 19:03",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "The week in charts: the FDA’s revolving door",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+        "published_at": "2026-12-04 16:09",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
+        "published_at": "2026-12-04 16:01",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Details about gene therapy death raise questions about brain-targeting approach",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+        "published_at": "2026-12-04 15:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+        "published_at": "2026-12-04 14:57",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Google deepens clinical AI push with new open model for developers",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+        "published_at": "2026-12-04 14:10",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+        "published_at": "2026-12-04 12:41",
+        "category": "Vaccines & mRNA"
+    },
+    {
+        "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
+        "published_at": "2026-12-04 12:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
         "title": "Auchincloss steers away from IRA, proposes four new drug bills",
         "source": "Endpoints News",
         "url": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
@@ -179,62 +235,6 @@
         "source": "Endpoints News",
         "url": "https://endpoints.news/dea-permanently-eases-virtual-prescribing-of-controlled-substances/",
         "published_at": "2026-12-01 18:39",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Drug pricing protections are starting to show up in pharma licensing deals",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/drug-pricing-protections-are-starting-to-show-up-in-pharma-licensing-deals/",
-        "published_at": "2026-12-01 18:03",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
-        "published_at": "2026-12-01 17:19",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Is AI care the new telehealth?",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/is-ai-care-the-new-telehealth/",
-        "published_at": "2026-12-01 17:17",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-        "published_at": "2026-12-01 17:13",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-        "published_at": "2026-12-01 17:03",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Former BeOne exec builds new cancer biotech in up to $1.2B China deal",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/former-beone-exec-builds-new-cancer-biotech-in-up-to-1-2b-china-deal/",
-        "published_at": "2026-12-01 16:03",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Lilly's latest AI biotech deal; J&J's Icotyde performs well against Crohn's",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/lillys-latest-ai-biotech-deal-jjs-icotyde-performs-well-against-crohns/",
-        "published_at": "2026-12-01 15:35",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Roche bets big on NLRP3 inflammasome inhibitor for Alzheimer’s",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/roche-bets-big-on-nlrp3-inflammasome-inhibitor-for-alzheimers/",
-        "published_at": "2026-12-01 15:26",
         "category": "Pharma & FDA Regulatory"
     }
 ]
