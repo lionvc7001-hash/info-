@@ -1,5 +1,103 @@
 [
     {
+        "title": "HHS’ new 340B rebate model pilot gets early wins",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/hhs-new-340b-rebate-model-pilot-gets-early-wins/",
+        "published_at": "2026-12-07 20:22",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
+        "published_at": "2026-12-07 18:28",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "FDA's Brenner vows to be 'relentless advocate' for staff",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fdas-brenner-vows-to-be-relentless-advocate-for-staff/",
+        "published_at": "2026-12-07 18:02",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Drugmakers resist Democrats' call for Trump drug pricing disclosures",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/drugmakers-resist-democrats-call-for-trump-drug-pricing-disclosures/",
+        "published_at": "2026-12-07 17:46",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/",
+        "published_at": "2026-12-07 17:42",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+        "published_at": "2026-12-07 17:17",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+        "published_at": "2026-12-07 16:36",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
+        "published_at": "2026-12-07 15:46",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
+        "published_at": "2026-12-07 15:32",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+        "published_at": "2026-12-07 13:23",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
+        "published_at": "2026-12-07 11:48",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
+        "published_at": "2026-12-07 11:38",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
+        "published_at": "2026-12-07 10:00",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes.",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
+        "published_at": "2026-12-07 10:00",
+        "category": "Clinical Trials & R&D"
+    },
+    {
         "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
         "source": "Endpoints News",
         "url": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
@@ -98,13 +196,6 @@
         "category": "Clinical Trials"
     },
     {
-        "title": "5 pharma policy fights to watch in the next Congress",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
-        "published_at": "2026-12-03 15:39",
-        "category": "Clinical Trials & R&D"
-    },
-    {
         "title": "What NYC’s healthcare pros are talking about",
         "source": "Endpoints News",
         "url": "https://endpoints.news/what-nycs-healthcare-pros-are-talking-about/",
@@ -145,96 +236,5 @@
         "url": "https://endpoints.news/flagships-pioneering-medicines-enters-clinic-with-rhythm-like-obesity-drug/",
         "published_at": "2026-12-03 12:00",
         "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
-        "published_at": "2026-12-03 11:55",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Blackbird Health raises $32M Series B for pediatric mental health",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
-        "published_at": "2026-12-03 11:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "How Luke Miels is driving dealmaking at GSK",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk/",
-        "published_at": "2026-12-02 17:01",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "BBOT's stock sinks on KRAS info; Boehringer, Gates Ventures lead new consortium",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium/",
-        "published_at": "2026-12-02 16:37",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Argenx, with new data, unlocks a second major drug franchise",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
-        "published_at": "2026-12-02 15:42",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Cancer specialist CatalYm reloads with $153M",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
-        "published_at": "2026-12-02 14:14",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Q&A: Chronicle Bio CEO Fidji Simo on tackling POTS, ME/CFS, long Covid",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/qa-chronicle-bio-ceo-fidji-simo-on-tackling-pots-me-cfs-long-covid/",
-        "published_at": "2026-12-02 14:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "CatalYm collects $153M for cancer cachexia competition with Pfizer",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/",
-        "published_at": "2026-12-02 12:00",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Alterome lines up $140M Series C as KRAS momentum builds",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds/",
-        "published_at": "2026-12-02 12:00",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Alterome banks $140M in search of a better KRAS drug",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-        "published_at": "2026-12-02 12:00",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
-        "published_at": "2026-12-02 11:20",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-        "published_at": "2026-12-01 23:15",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
-        "published_at": "2026-12-01 19:22",
-        "category": "Mergers & Acquisitions"
     }
 ]
