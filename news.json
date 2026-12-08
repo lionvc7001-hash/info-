@@ -1,5 +1,82 @@
 [
     {
+        "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
+        "published_at": "2026-12-08 19:27",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "J&J, with latest sales forecast, asks investors to think long-term",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
+        "published_at": "2026-12-08 17:10",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Lilly outlicenses cancer drug to Andrew Lo-backed Khora Therapeutics",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/lilly-outlicenses-cancer-drug-to-andrew-lo-backed-khora-therapeutics/",
+        "published_at": "2026-12-08 16:26",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
+        "published_at": "2026-12-08 16:15",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "What’s driving telehealth M&A",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/whats-driving-telehealth-ma/",
+        "published_at": "2026-12-08 14:58",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
+        "published_at": "2026-12-08 14:01",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
+        "published_at": "2026-12-08 14:00",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "FDA demands safeguards before approving Cogent drug for rare disease",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+        "published_at": "2026-12-08 13:32",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Epana launches with $118M to develop precision immunology therapies with AI",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/",
+        "published_at": "2026-12-08 11:00",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
+        "published_at": "2026-12-08 11:00",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Cogent's mast cell drug bezuclastinib will need REMS, shares sink",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
+        "published_at": "2026-12-08 10:44",
+        "category": "FDA & Regulatory"
+    },
+    {
         "title": "Lilly outlines big plans to beat pharma's patent cliff curse",
         "source": "Endpoints News",
         "url": "https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/",
@@ -91,18 +168,18 @@
         "category": "Clinical Trials"
     },
     {
-        "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
-        "published_at": "2026-12-07 10:00",
-        "category": "Clinical Trials"
-    },
-    {
         "title": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes.",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
         "published_at": "2026-12-07 10:00",
         "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
+        "published_at": "2026-12-07 10:00",
+        "category": "Clinical Trials"
     },
     {
         "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
@@ -147,20 +224,6 @@
         "category": "Pharma & FDA Regulatory"
     },
     {
-        "title": "Google deepens clinical AI push with new open model for developers",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-        "published_at": "2026-12-04 14:10",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-        "published_at": "2026-12-04 12:41",
-        "category": "Vaccines & mRNA"
-    },
-    {
         "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
         "source": "Endpoints News",
         "url": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
@@ -173,68 +236,5 @@
         "url": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
         "published_at": "2026-12-03 19:42",
         "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
-        "published_at": "2026-12-03 18:40",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
-        "published_at": "2026-12-03 16:16",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Arrowhead details updated data for RNAi obesity drug",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-        "published_at": "2026-12-03 16:16",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-        "published_at": "2026-12-03 15:57",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "What NYC’s healthcare pros are talking about",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/what-nycs-healthcare-pros-are-talking-about/",
-        "published_at": "2026-12-03 15:21",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-        "published_at": "2026-12-03 14:53",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Four burning questions after Summit's positive global study",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
-        "published_at": "2026-12-03 14:15",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Resolvd raises $7M to fix hospital supply chains with AI",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/",
-        "published_at": "2026-12-03 13:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "J&J, WuXi AppTec expand US presence as Bayer, WuXi Biologics grow in China",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/jj-wuxi-apptec-expand-us-presence-as-bayer-wuxi-biologics-grow-in-china/",
-        "published_at": "2026-12-03 12:52",
-        "category": "Mergers & Acquisitions"
     }
 ]
