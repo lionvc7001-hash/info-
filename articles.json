@@ -1,5 +1,131 @@
 [
     {
+        "title": "Ro secures up to $2B from General Catalyst to get more customers",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
+        "published_at": "2026-12-09 19:24",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Head of congressional panel plans new lobbying firm in 2027",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/head-of-congressional-panel-plans-new-lobbying-firm-in-2027/",
+        "published_at": "2026-12-09 19:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Drug industry heavyweights push back against Treasury rule",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/drug-industry-heavyweights-push-back-against-treasury-rule/",
+        "published_at": "2026-12-09 18:32",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/",
+        "published_at": "2026-12-09 18:32",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+        "published_at": "2026-12-09 18:05",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo/",
+        "published_at": "2026-12-09 16:44",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+        "published_at": "2026-12-09 16:24",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Sanofi gives up on Nurix's STAT6 work; Dianthus' shares rise on neuropathy data",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/sanofi-gives-up-on-nurixs-stat6-work-dianthus-shares-rise-on-neuropathy-data/",
+        "published_at": "2026-12-09 15:51",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
+        "published_at": "2026-12-09 15:31",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "State medical board group proposes framework for overseeing clinical AI",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+        "published_at": "2026-12-09 15:17",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Cash-strapped Inventiva plummets on delayed pivotal MASH readout",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/cash-strapped-inventiva-plummets-on-delayed-pivotal-mash-readout/",
+        "published_at": "2026-12-09 15:08",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+        "published_at": "2026-12-09 14:32",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+        "published_at": "2026-12-09 12:30",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+        "published_at": "2026-12-09 12:18",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
+        "published_at": "2026-12-09 12:00",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
+        "published_at": "2026-12-09 11:30",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "UK biotech Enara lands $117M for T cell engagers",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
+        "published_at": "2026-12-09 08:00",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
+        "published_at": "2026-12-09 08:00",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
         "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
         "source": "Endpoints News",
         "url": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
@@ -98,27 +224,6 @@
         "category": "Mergers & Acquisitions"
     },
     {
-        "title": "FDA's Brenner vows to be 'relentless advocate' for staff",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/fdas-brenner-vows-to-be-relentless-advocate-for-staff/",
-        "published_at": "2026-12-07 18:02",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Drugmakers resist Democrats' call for Trump drug pricing disclosures",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/drugmakers-resist-democrats-call-for-trump-drug-pricing-disclosures/",
-        "published_at": "2026-12-07 17:46",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/",
-        "published_at": "2026-12-07 17:42",
-        "category": "Clinical Trials"
-    },
-    {
         "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
@@ -131,110 +236,5 @@
         "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
         "published_at": "2026-12-07 16:36",
         "category": "Clinical Trials"
-    },
-    {
-        "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
-        "published_at": "2026-12-07 15:46",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
-        "published_at": "2026-12-07 15:32",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
-        "published_at": "2026-12-07 13:23",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
-        "published_at": "2026-12-07 11:48",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
-        "published_at": "2026-12-07 11:38",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes.",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
-        "published_at": "2026-12-07 10:00",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
-        "published_at": "2026-12-07 10:00",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
-        "published_at": "2026-12-05 11:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
-        "published_at": "2026-12-04 19:03",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "The week in charts: the FDA’s revolving door",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
-        "published_at": "2026-12-04 16:09",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
-        "published_at": "2026-12-04 16:01",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Details about gene therapy death raise questions about brain-targeting approach",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
-        "published_at": "2026-12-04 15:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
-        "published_at": "2026-12-04 14:57",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
-        "published_at": "2026-12-04 12:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Auchincloss steers away from IRA, proposes four new drug bills",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
-        "published_at": "2026-12-03 19:42",
-        "category": "Pharma & FDA Regulatory"
     }
 ]
