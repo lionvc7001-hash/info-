@@ -1,5 +1,103 @@
 [
     {
+        "title": "Takeda outlines ambitions to maintain leadership in orexin space",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
+        "published_at": "2026-12-11 20:09",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "EU committee recommends against authorization for Merck KGaA drug",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/eu-committee-recommends-against-authorization-for-merck-kgaa-drug/",
+        "published_at": "2026-12-11 18:55",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+        "published_at": "2026-12-11 17:12",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
+        "published_at": "2026-12-11 16:32",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Novo Nordisk Foundation’s incoming CEO on its cardiometabolic focus and moving beyond the lab",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/novo-nordisk-foundations-incoming-ceo-on-its-cardiometabolic-focus-and-moving-beyond-the-lab/",
+        "published_at": "2026-12-11 16:23",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
+        "published_at": "2026-12-11 15:55",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "BioNTech says it won't partner with founders' new company",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/biontech-says-it-wont-partner-with-founders-new-company/",
+        "published_at": "2026-12-11 14:08",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/lexicon-aims-for-heart-muscle-disorder-win-for-fda-rejected-diabetes-drug/",
+        "published_at": "2026-12-11 13:00",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Emil Kakkis takes a final bow at Ultragenyx; Zealand Pharma, Alumis CMOs to step down",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/emil-kakkis-takes-a-final-bow-at-ultragenyx-zealand-pharma-alumis-cmos-to-step-down/",
+        "published_at": "2026-12-11 12:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "This week in charts: the year in biotech M&A and IPOs",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+        "published_at": "2026-12-11 12:00",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Pain biotech with assets from Korea, China aims to outdo Vertex's Journavx with $195M",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/pain-biotech-with-assets-from-korea-china-aims-to-outdo-vertexs-journavx-with-195m/",
+        "published_at": "2026-12-11 11:30",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
+        "published_at": "2026-12-11 11:30",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Novo Nordisk Foundation names new CEO as Krogsgaard Thomsen moves to chair",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/novo-nordisk-foundation-names-new-ceo-as-krogsgaard-thomsen-moves-to-chair/",
+        "published_at": "2026-12-11 11:01",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
+        "published_at": "2026-12-11 08:00",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
         "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
         "source": "Endpoints News",
         "url": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
@@ -119,53 +217,11 @@
         "category": "Gene Editing & CRISPR"
     },
     {
-        "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
-        "published_at": "2026-12-09 18:05",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo/",
-        "published_at": "2026-12-09 16:44",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
         "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
         "published_at": "2026-12-09 16:24",
         "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Sanofi gives up on Nurix's STAT6 work; Dianthus' shares rise on neuropathy data",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/sanofi-gives-up-on-nurixs-stat6-work-dianthus-shares-rise-on-neuropathy-data/",
-        "published_at": "2026-12-09 15:51",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
-        "published_at": "2026-12-09 15:31",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "State medical board group proposes framework for overseeing clinical AI",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
-        "published_at": "2026-12-09 15:17",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Cash-strapped Inventiva plummets on delayed pivotal MASH readout",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/cash-strapped-inventiva-plummets-on-delayed-pivotal-mash-readout/",
-        "published_at": "2026-12-09 15:08",
-        "category": "Clinical Trials"
     },
     {
         "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
@@ -175,66 +231,10 @@
         "category": "Mergers & Acquisitions"
     },
     {
-        "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
-        "published_at": "2026-12-09 12:30",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
         "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
         "published_at": "2026-12-09 12:18",
         "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
-        "published_at": "2026-12-09 12:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
-        "published_at": "2026-12-09 11:30",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "UK biotech Enara lands $117M for T cell engagers",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
-        "published_at": "2026-12-09 08:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
-        "published_at": "2026-12-09 08:00",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "J&J, with latest sales forecast, asks investors to think long-term",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
-        "published_at": "2026-12-08 17:10",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
-        "published_at": "2026-12-08 14:01",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "FDA demands safeguards before approving Cogent drug for rare disease",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
-        "published_at": "2026-12-08 13:32",
-        "category": "FDA & Regulatory"
     }
 ]
