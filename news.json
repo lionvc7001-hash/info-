@@ -1,5 +1,96 @@
 [
     {
+        "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
+        "published_at": "2026-12-10 19:14",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Why investors are embracing Lilly's biotech buying spree",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/",
+        "published_at": "2026-12-10 18:46",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
+        "published_at": "2026-12-10 17:13",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+        "published_at": "2026-12-10 16:58",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Vanda says no to Bausch Health’s M&A offer",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/vanda-says-no-to-bausch-healths-ma-offer/",
+        "published_at": "2026-12-10 16:45",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Neumora, Aligos, Alumis and Voyager shrink ambitions, with some laying off staff",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/neumora-aligos-alumis-and-voyager-shrink-ambitions-with-some-laying-off-staff/",
+        "published_at": "2026-12-10 16:05",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+        "published_at": "2026-12-10 16:04",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "What’s next for AI scribes",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/whats-next-for-ai-scribes/",
+        "published_at": "2026-12-10 15:36",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "AI scribes lost their edge. Now they’re trying on new identities",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
+        "published_at": "2026-12-10 14:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+        "published_at": "2026-12-10 13:52",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
+        "published_at": "2026-12-10 13:00",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Endpoints 100 survey: Biotech execs aren’t partying about their prospects for 2027, but they’ll do",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/endpoints-100-survey-biotech-execs-arent-partying-about-their-prospects-for-2027-but-theyll-do/",
+        "published_at": "2026-12-10 11:30",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
+        "published_at": "2026-12-10 11:19",
+        "category": "Mergers & Acquisitions"
+    },
+    {
         "title": "Ro secures up to $2B from General Catalyst to get more customers",
         "source": "Endpoints News",
         "url": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
@@ -126,39 +217,11 @@
         "category": "Immunotherapy & Oncology"
     },
     {
-        "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
-        "published_at": "2026-12-08 19:27",
-        "category": "Mergers & Acquisitions"
-    },
-    {
         "title": "J&J, with latest sales forecast, asks investors to think long-term",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
         "published_at": "2026-12-08 17:10",
         "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Lilly outlicenses cancer drug to Andrew Lo-backed Khora Therapeutics",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/lilly-outlicenses-cancer-drug-to-andrew-lo-backed-khora-therapeutics/",
-        "published_at": "2026-12-08 16:26",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
-        "published_at": "2026-12-08 16:15",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "What’s driving telehealth M&A",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/whats-driving-telehealth-ma/",
-        "published_at": "2026-12-08 14:58",
-        "category": "Pharma & FDA Regulatory"
     },
     {
         "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
@@ -168,73 +231,10 @@
         "category": "Clinical Trials & R&D"
     },
     {
-        "title": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
-        "published_at": "2026-12-08 14:00",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
         "title": "FDA demands safeguards before approving Cogent drug for rare disease",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
         "published_at": "2026-12-08 13:32",
         "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Epana launches with $118M to develop precision immunology therapies with AI",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/",
-        "published_at": "2026-12-08 11:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
-        "published_at": "2026-12-08 11:00",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Cogent's mast cell drug bezuclastinib will need REMS, shares sink",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
-        "published_at": "2026-12-08 10:44",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Lilly outlines big plans to beat pharma's patent cliff curse",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/",
-        "published_at": "2026-12-08 03:08",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "HHS’ new 340B rebate model pilot gets early wins",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/hhs-new-340b-rebate-model-pilot-gets-early-wins/",
-        "published_at": "2026-12-07 20:22",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
-        "published_at": "2026-12-07 18:28",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
-        "published_at": "2026-12-07 17:17",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-        "published_at": "2026-12-07 16:36",
-        "category": "Clinical Trials"
     }
 ]
