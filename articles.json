@@ -1,5 +1,89 @@
 [
     {
+        "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+        "published_at": "2026-12-16 21:05",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "GSK gains COPD drug in buyout of stealthy startup",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+        "published_at": "2026-12-16 21:00",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Elevance introduces new health plan that ditches deductibles and copays",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/elevance-introduces-new-health-plan-that-ditches-deductibles-and-copays/",
+        "published_at": "2026-12-16 20:32",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
+        "published_at": "2026-12-16 20:00",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "The Senate’s healthcare deadline",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/the-senates-healthcare-deadline/",
+        "published_at": "2026-12-16 19:05",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Alkermes pops on new data for sleep drug",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+        "published_at": "2026-12-16 17:14",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Xenon bounces back with surprise win in depression study",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+        "published_at": "2026-12-16 16:50",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
+        "published_at": "2026-12-16 16:31",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+        "published_at": "2026-12-16 16:27",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Xenon soars on late-stage depression win despite high dropout rate",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
+        "published_at": "2026-12-16 16:14",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
+        "published_at": "2026-12-16 15:52",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+        "published_at": "2026-12-16 15:13",
+        "category": "FDA & Regulatory"
+    },
+    {
         "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
         "source": "Endpoints News",
         "url": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
@@ -133,59 +217,10 @@
         "category": "Mergers & Acquisitions"
     },
     {
-        "title": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/j-immunome-slips-orukas-500m-offering/",
-        "published_at": "2026-12-15 15:20",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Arul Health raises $2M to build a personal AI assistant for chronic care",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
-        "published_at": "2026-12-15 14:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Erasca licenses PRMT5 drug from China, raises $400M",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/",
-        "published_at": "2026-12-15 10:42",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
-        "published_at": "2026-12-15 07:47",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "#ASH26: Relay confirms plan for accelerated approval of vascular anomalies drug",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
-        "published_at": "2026-12-14 21:00",
-        "category": "Clinical Trials"
-    },
-    {
         "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
         "published_at": "2026-12-14 20:05",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/bristol-myers-latest-setback-puts-its-future-in-cardiovascular-medicine-in-question/",
-        "published_at": "2026-12-14 19:53",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/",
-        "published_at": "2026-12-14 19:34",
         "category": "Mergers & Acquisitions"
     },
     {
@@ -201,40 +236,5 @@
         "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
         "published_at": "2026-12-14 16:34",
         "category": "Clinical Trials"
-    },
-    {
-        "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
-        "published_at": "2026-12-14 14:17",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "The expanding role of testing in clinical trial design",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
-        "published_at": "2026-12-14 10:00",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "From risk to readiness: Building safety evidence before submission",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
-        "published_at": "2026-12-14 10:00",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-        "published_at": "2026-12-11 17:12",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
-        "published_at": "2026-12-11 16:32",
-        "category": "Gene Editing & CRISPR"
     }
 ]
