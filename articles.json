@@ -1,6 +1,139 @@
 [
     {
-        "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
+        "title": "How a top FDA official talks about CDER's new trials modernization office",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/",
+        "published_at": "2026-12-16 00:07",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "FDA rejects Praxis’ rare epilepsy drug, company says agency 'inaccurate' in reasoning",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-rejects-praxis-rare-epilepsy-drug-company-says-agency-inaccurate-in-reasoning/",
+        "published_at": "2026-12-16 00:02",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
+        "published_at": "2026-12-15 19:50",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "More than 1M Medicare users got GLP-1s under US weight-loss access program",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/",
+        "published_at": "2026-12-15 19:46",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "AI audit raises concerns over research from Nobel laureate David Baker's lab",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/ai-audit-raises-concerns-over-research-from-nobel-laureate-david-bakers-lab/",
+        "published_at": "2026-12-15 19:30",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Shine raises $310M to bet on fusion tech for isotope manufacturing",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/shine-raises-310-million-to-bet-on-fusion-tech-for-isotope-manufacturing/",
+        "published_at": "2026-12-15 18:01",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/pfizers-patent-cliff-gets-steeper-with-12-5b-hit-through-2028/",
+        "published_at": "2026-12-15 17:30",
+        "category": "Vaccines & mRNA"
+    },
+    {
+        "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
+        "published_at": "2026-12-15 17:17",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+        "published_at": "2026-12-15 16:57",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "FDA approves Grail's multi-cancer test",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-approves-grails-multi-cancer-test/",
+        "published_at": "2026-12-15 16:43",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Absci shares surge, then fall off a cliff, after early look at baldness results",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/absci-shares-surge-then-fall-off-a-cliff-after-early-look-at-baldness-results/",
+        "published_at": "2026-12-15 16:31",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Kodiak gets another late-stage eye disease win, but the low dose beats the high",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/kodiak-gets-another-late-stage-eye-disease-win-but-the-low-dose-beats-the-high/",
+        "published_at": "2026-12-15 16:27",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "'Wegovy Plus'? Novo may lean into branding for CagriSema launch",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch/",
+        "published_at": "2026-12-15 15:54",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "AMA chimes in on AI sandboxes",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/ama-chimes-in-on-ai-sandboxes/",
+        "published_at": "2026-12-15 15:54",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Merck's anti-TL1A drug succeeds in Phase 3 UC study, fails mid-stage arthritis trial",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/mercks-anti-tl1a-drug-succeeds-in-phase-3-uc-study-fails-mid-stage-arthritis-trial/",
+        "published_at": "2026-12-15 15:35",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/j-immunome-slips-orukas-500m-offering/",
+        "published_at": "2026-12-15 15:20",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Arul Health raises $2M to build a personal AI assistant for chronic care",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
+        "published_at": "2026-12-15 14:00",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Erasca licenses PRMT5 drug from China, raises $400M",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/",
+        "published_at": "2026-12-15 10:42",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
+        "published_at": "2026-12-15 07:47",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "#ASH26: Relay confirms plan for accelerated approval of vascular anomalies drug",
         "source": "Endpoints News",
         "url": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
         "published_at": "2026-12-14 21:00",
@@ -70,32 +203,11 @@
         "category": "FDA & Regulatory"
     },
     {
-        "title": "Oruka surges after it touts yearly data for Skyrizi challenger, pushes up Phase 3 trial",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/oruka-surges-after-it-touts-yearly-data-for-skyrizi-challenger-pushes-up-phase-3-trial/",
-        "published_at": "2026-12-14 14:51",
-        "category": "Clinical Trials"
-    },
-    {
         "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
         "published_at": "2026-12-14 14:17",
         "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Updated: Bristol Myers and J&J’s blood thinner misses in another trial",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/bristol-myers-squibb-and-johnson-johnsons-blood-thinner-misses-in-another-trial/",
-        "published_at": "2026-12-14 12:23",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Frontier Medicines teams with Chugai on drug R&D",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/exclusive-frontier-medicines-teams-with-chugai-on-drug-rd/",
-        "published_at": "2026-12-14 12:00",
-        "category": "Immunotherapy & Oncology"
     },
     {
         "title": "The expanding role of testing in clinical trial design",
@@ -112,48 +224,6 @@
         "category": "FDA & Regulatory"
     },
     {
-        "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
-        "published_at": "2026-12-13 17:40",
-        "category": "Vaccines & mRNA"
-    },
-    {
-        "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
-        "published_at": "2026-12-12 15:20",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
-        "published_at": "2026-12-12 13:01",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
-        "published_at": "2026-12-12 11:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Takeda outlines ambitions to maintain leadership in orexin space",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
-        "published_at": "2026-12-11 20:09",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "EU committee recommends against authorization for Merck KGaA drug",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/eu-committee-recommends-against-authorization-for-merck-kgaa-drug/",
-        "published_at": "2026-12-11 18:55",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
         "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
@@ -166,75 +236,5 @@
         "url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
         "published_at": "2026-12-11 16:32",
         "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Novo Nordisk Foundation’s incoming CEO on its cardiometabolic focus and moving beyond the lab",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/novo-nordisk-foundations-incoming-ceo-on-its-cardiometabolic-focus-and-moving-beyond-the-lab/",
-        "published_at": "2026-12-11 16:23",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
-        "published_at": "2026-12-11 15:55",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "BioNTech says it won't partner with founders' new company",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/biontech-says-it-wont-partner-with-founders-new-company/",
-        "published_at": "2026-12-11 14:08",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/lexicon-aims-for-heart-muscle-disorder-win-for-fda-rejected-diabetes-drug/",
-        "published_at": "2026-12-11 13:00",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Emil Kakkis takes a final bow at Ultragenyx; Zealand Pharma, Alumis CMOs to step down",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/emil-kakkis-takes-a-final-bow-at-ultragenyx-zealand-pharma-alumis-cmos-to-step-down/",
-        "published_at": "2026-12-11 12:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "This week in charts: the year in biotech M&A and IPOs",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
-        "published_at": "2026-12-11 12:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Pain biotech with assets from Korea, China aims to outdo Vertex's Journavx with $195M",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/pain-biotech-with-assets-from-korea-china-aims-to-outdo-vertexs-journavx-with-195m/",
-        "published_at": "2026-12-11 11:30",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
-        "published_at": "2026-12-11 11:30",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Novo Nordisk Foundation names new CEO as Krogsgaard Thomsen moves to chair",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/novo-nordisk-foundation-names-new-ceo-as-krogsgaard-thomsen-moves-to-chair/",
-        "published_at": "2026-12-11 11:01",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
-        "published_at": "2026-12-11 08:00",
-        "category": "Immunotherapy & Oncology"
     }
 ]
