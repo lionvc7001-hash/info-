@@ -1,5 +1,40 @@
 [
     {
+        "title": "Merck and Moderna’s vaccine is working. The next hurdle is making enough of it",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
+        "published_at": "2026-12-17 20:14",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+        "published_at": "2026-12-17 17:13",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
+        "published_at": "2026-12-17 17:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
+        "published_at": "2026-12-17 16:17",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+        "published_at": "2026-12-17 16:04",
+        "category": "Mergers & Acquisitions"
+    },
+    {
         "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
         "source": "Endpoints News",
         "url": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
@@ -182,27 +217,6 @@
         "category": "Mergers & Acquisitions"
     },
     {
-        "title": "AI audit raises concerns over research from Nobel laureate David Baker's lab",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ai-audit-raises-concerns-over-research-from-nobel-laureate-david-bakers-lab/",
-        "published_at": "2026-12-15 19:30",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Shine raises $310M to bet on fusion tech for isotope manufacturing",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/shine-raises-310-million-to-bet-on-fusion-tech-for-isotope-manufacturing/",
-        "published_at": "2026-12-15 18:01",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/pfizers-patent-cliff-gets-steeper-with-12-5b-hit-through-2028/",
-        "published_at": "2026-12-15 17:30",
-        "category": "Vaccines & mRNA"
-    },
-    {
         "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
@@ -222,19 +236,5 @@
         "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
         "published_at": "2026-12-14 20:05",
         "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
-        "published_at": "2026-12-14 17:13",
-        "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
-        "published_at": "2026-12-14 16:34",
-        "category": "Clinical Trials"
     }
 ]
