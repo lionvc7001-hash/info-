@@ -1,6 +1,34 @@
 [
     {
-        "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+        "title": "The Endpoints winners and losers list: best and worst of biotech in 2026",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
+        "published_at": "2026-12-18 13:30",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/",
+        "published_at": "2026-12-18 12:00",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+        "published_at": "2026-12-18 11:00",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+        "published_at": "2026-12-18 11:00",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
         "source": "Endpoints News",
         "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
         "published_at": "2026-12-17 22:48",
@@ -196,27 +224,6 @@
         "category": "Mergers & Acquisitions"
     },
     {
-        "title": "Bayer ramps up cardio R&D, striking multiprogram siRNA deal with Ribo",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/bayer-ramps-up-cardio-rd-striking-multiprogram-sirna-deal-with-ribo/",
-        "published_at": "2026-12-16 09:03",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "How a top FDA official talks about CDER's new trial modernization office",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/",
-        "published_at": "2026-12-16 00:07",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "FDA rejects Praxis’ rare epilepsy drug, company says agency 'inaccurate' in reasoning",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/fda-rejects-praxis-rare-epilepsy-drug-company-says-agency-inaccurate-in-reasoning/",
-        "published_at": "2026-12-16 00:02",
-        "category": "FDA & Regulatory"
-    },
-    {
         "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
@@ -229,12 +236,5 @@
         "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
         "published_at": "2026-12-15 16:57",
         "category": "Clinical Trials"
-    },
-    {
-        "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-        "published_at": "2026-12-14 20:05",
-        "category": "Mergers & Acquisitions"
     }
 ]
