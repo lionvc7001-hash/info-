@@ -1,6 +1,55 @@
 [
     {
-        "title": "The Endpoints winners and losers list: best and worst of biotech in 2026",
+        "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+        "published_at": "2026-12-18 18:31",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Germany takes a step to make its drug market more appealing to pharma companies",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+        "published_at": "2026-12-18 18:17",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Novo to undercut Lilly on price with new obesity drug",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+        "published_at": "2026-12-18 16:53",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "This week in charts: Which biotech VCs team up the most?",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+        "published_at": "2026-12-18 15:48",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
+        "published_at": "2026-12-18 15:45",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+        "published_at": "2026-12-18 15:13",
+        "category": "Vaccines & mRNA"
+    },
+    {
+        "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
+        "published_at": "2026-12-18 14:42",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
         "source": "Endpoints News",
         "url": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
         "published_at": "2026-12-18 13:30",
@@ -186,55 +235,6 @@
         "source": "Endpoints News",
         "url": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
         "published_at": "2026-12-16 16:14",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
-        "published_at": "2026-12-16 15:52",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
-        "published_at": "2026-12-16 15:13",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
-        "published_at": "2026-12-16 13:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
-        "published_at": "2026-12-16 12:02",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
-        "published_at": "2026-12-16 12:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
-        "published_at": "2026-12-15 17:17",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
-        "published_at": "2026-12-15 16:57",
         "category": "Clinical Trials"
     }
 ]
