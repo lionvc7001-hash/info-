@@ -1,5 +1,61 @@
 [
     {
+        "title": "Congress passes year-end healthcare bill benefitting biosimilars and generics",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
+        "published_at": "2026-12-21 15:39",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
+        "published_at": "2026-12-21 15:07",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
+        "published_at": "2026-12-21 14:51",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Senate passes healthcare package in Congress’ final hours",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+        "published_at": "2026-12-21 14:35",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
+        "published_at": "2026-12-21 12:37",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
+        "published_at": "2026-12-21 12:12",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Novartis’ ianalumab fails as frontline therapy for immune blood disorder",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/",
+        "published_at": "2026-12-21 12:09",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "FDA rejects Camurus’ acromegaly drug for the third time",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
+        "published_at": "2026-12-21 11:57",
+        "category": "FDA & Regulatory"
+    },
+    {
         "title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
         "source": "Endpoints News",
         "url": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
@@ -161,60 +217,11 @@
         "category": "Immunotherapy & Oncology"
     },
     {
-        "title": "Health Tech’s 2026 superlatives",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/health-techs-2026-superlatives/",
-        "published_at": "2026-12-17 15:42",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
-        "published_at": "2026-12-17 15:21",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
-        "published_at": "2026-12-17 12:18",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
-        "published_at": "2026-12-17 12:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
-        "published_at": "2026-12-17 12:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
-        "published_at": "2026-12-16 21:05",
-        "category": "Mergers & Acquisitions"
-    },
-    {
         "title": "GSK gains COPD drug in buyout of stealthy startup",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
         "published_at": "2026-12-16 21:00",
         "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Elevance introduces new health plan that ditches deductibles and copays",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/elevance-introduces-new-health-plan-that-ditches-deductibles-and-copays/",
-        "published_at": "2026-12-16 20:32",
-        "category": "Gene Editing & CRISPR"
     },
     {
         "title": "Alkermes pops on new data for sleep drug",
@@ -229,12 +236,5 @@
         "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
         "published_at": "2026-12-16 16:50",
         "category": "Clinical Trials"
-    },
-    {
-        "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
-        "published_at": "2026-12-16 16:27",
-        "category": "Immunotherapy & Oncology"
     }
 ]
