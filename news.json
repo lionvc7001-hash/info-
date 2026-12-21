@@ -1,6 +1,76 @@
 [
     {
-        "title": "Congress passes year-end healthcare bill benefitting biosimilars and generics",
+        "title": "FDA drafts guidance on statistical methods for pediatric drug work",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
+        "published_at": "2026-12-21 19:34",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
+        "published_at": "2026-12-21 19:19",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+        "published_at": "2026-12-21 18:05",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Germany’s plan to sweeten rebate divides drugmakers’ investment plans",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/germanys-plan-to-sweeten-rebate-divides-drugmakers-investment-plans/",
+        "published_at": "2026-12-21 17:57",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
+        "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+        "published_at": "2026-12-21 17:15",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Artios Pharma, Diagonal Therapeutics file for IPOs to kick off 2027 listings",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/artios-pharma-diagonal-therapeutics-file-for-ipos-to-kick-off-2027-listings/",
+        "published_at": "2026-12-21 16:46",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
+        "published_at": "2026-12-21 16:39",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+        "published_at": "2026-12-21 16:39",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "AstraZeneca ends Silence partnership; Cure Ventures' second fund",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/",
+        "published_at": "2026-12-21 16:37",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+        "published_at": "2026-12-21 15:41",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Congress passes year-end healthcare bill benefiting biosimilars and generics",
         "source": "Endpoints News",
         "url": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
         "published_at": "2026-12-21 15:39",
@@ -161,80 +231,10 @@
         "category": "Gene Editing & CRISPR"
     },
     {
-        "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
-        "published_at": "2026-12-17 22:48",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "HHS cracks down on clinics' 340B eligibility",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/hhs-cracks-down-on-clinics-340b-eligibility/",
-        "published_at": "2026-12-17 22:22",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Merck and Moderna’s cancer vaccine is working. The next hurdle is making enough of it",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
-        "published_at": "2026-12-17 20:14",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
         "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
         "published_at": "2026-12-17 17:13",
         "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
-        "published_at": "2026-12-17 17:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
-        "published_at": "2026-12-17 16:17",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
-        "published_at": "2026-12-17 16:04",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
-        "published_at": "2026-12-17 15:50",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "GSK gains COPD drug in buyout of stealthy startup",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-        "published_at": "2026-12-16 21:00",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Alkermes pops on new data for sleep drug",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-        "published_at": "2026-12-16 17:14",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Xenon bounces back with surprise win in depression study",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-        "published_at": "2026-12-16 16:50",
-        "category": "Clinical Trials"
     }
 ]
