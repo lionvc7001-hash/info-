@@ -1,5 +1,68 @@
 [
     {
+        "title": "NIH testing addiction med naltrexone as a long Covid remedy",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
+        "published_at": "2026-12-22 18:47",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+        "published_at": "2026-12-22 17:20",
+        "category": "Clinical Trials & R&D"
+    },
+    {
+        "title": "FDA acting chief of staff to resign next month",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
+        "published_at": "2026-12-22 17:19",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+        "published_at": "2026-12-22 17:06",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/",
+        "published_at": "2026-12-22 16:49",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/cullinan-reports-neurological-event-in-autoimmune-trial-stock-tumbles/",
+        "published_at": "2026-12-22 16:09",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+        "published_at": "2026-12-22 15:53",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+        "published_at": "2026-12-22 15:37",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "A year of ‘AI doctors’",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/a-year-of-ai-doctors/",
+        "published_at": "2026-12-22 14:56",
+        "category": "Pharma & FDA Regulatory"
+    },
+    {
         "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
         "source": "Endpoints News",
         "url": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
@@ -161,48 +224,6 @@
         "category": "FDA & Regulatory"
     },
     {
-        "title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
-        "published_at": "2026-12-21 06:30",
-        "category": "Immunotherapy & Oncology"
-    },
-    {
-        "title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
-        "published_at": "2026-12-21 03:12",
-        "category": "Mergers & Acquisitions"
-    },
-    {
-        "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/anthropic-launches-claude-conjectures-biopharmas-winners-and-losers-and-more/",
-        "published_at": "2026-12-19 11:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
-        "published_at": "2026-12-18 18:39",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
-        "published_at": "2026-12-18 18:31",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "Germany takes a step to make its drug market more appealing to pharma companies",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
-        "published_at": "2026-12-18 18:17",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
         "title": "Novo to undercut Lilly on price with new obesity drug",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
@@ -215,26 +236,5 @@
         "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
         "published_at": "2026-12-18 15:48",
         "category": "Clinical Trials & R&D"
-    },
-    {
-        "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
-        "published_at": "2026-12-18 15:45",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
-        "published_at": "2026-12-18 15:13",
-        "category": "Vaccines & mRNA"
-    },
-    {
-        "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-        "published_at": "2026-12-18 11:00",
-        "category": "Gene Editing & CRISPR"
     }
 ]
