@@ -1,5 +1,40 @@
 [
     {
+        "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
+        "published_at": "2026-12-22 12:13",
+        "category": "Immunotherapy & Oncology"
+    },
+    {
+        "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+        "published_at": "2026-12-22 12:04",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
+        "published_at": "2026-12-22 12:00",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
+        "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+        "published_at": "2026-12-22 12:00",
+        "category": "Mergers & Acquisitions"
+    },
+    {
+        "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
+        "published_at": "2026-12-22 11:45",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
         "title": "FDA drafts guidance on statistical methods for pediatric drug work",
         "source": "Endpoints News",
         "url": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
@@ -56,7 +91,7 @@
         "category": "Mergers & Acquisitions"
     },
     {
-        "title": "AstraZeneca ends Silence partnership; Cure Ventures' second fund",
+        "title": "AstraZeneca ends Silence partnership; J&J's T cell engager pact with Veraxa",
         "source": "Endpoints News",
         "url": "https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/",
         "published_at": "2026-12-21 16:37",
@@ -196,45 +231,10 @@
         "category": "Vaccines & mRNA"
     },
     {
-        "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
-        "published_at": "2026-12-18 14:42",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
-        "published_at": "2026-12-18 13:30",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/",
-        "published_at": "2026-12-18 12:00",
-        "category": "Pharma & FDA Regulatory"
-    },
-    {
-        "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
-        "published_at": "2026-12-18 11:00",
-        "category": "Clinical Trials"
-    },
-    {
         "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
         "published_at": "2026-12-18 11:00",
-        "category": "Gene Editing & CRISPR"
-    },
-    {
-        "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
-        "published_at": "2026-12-17 17:13",
         "category": "Gene Editing & CRISPR"
     }
 ]
