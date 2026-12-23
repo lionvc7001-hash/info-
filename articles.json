@@ -1,5 +1,12 @@
 [
     {
+        "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+        "published_at": "2026-12-23 12:42",
+        "category": "Gene Editing & CRISPR"
+    },
+    {
         "title": "AstraZeneca axes bispecific cancer drug in research setback",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
@@ -229,12 +236,5 @@
         "url": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
         "published_at": "2026-12-21 11:57",
         "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Novo to undercut Lilly on price with new obesity drug",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-        "published_at": "2026-12-18 16:53",
-        "category": "Clinical Trials"
     }
 ]
