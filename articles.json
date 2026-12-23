@@ -1,5 +1,33 @@
 [
     {
+        "title": "The FDA's end-of-year trial modernization push",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/the-fdas-end-of-year-trial-modernization-push/",
+        "published_at": "2026-12-23 17:04",
+        "category": "Clinical Trials"
+    },
+    {
+        "title": "MediciNova's stock falls on ALS result; Grail offering raises $403M",
+        "source": "Endpoints News",
+        "url": "https://endpoints.news/medicinovas-stock-falls-on-als-result-grail-offering-raises-403m/",
+        "published_at": "2026-12-23 16:03",
+        "category": "Vaccines & mRNA"
+    },
+    {
+        "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+        "published_at": "2026-12-23 16:01",
+        "category": "FDA & Regulatory"
+    },
+    {
+        "title": "Where does Duchenne drug research go from here?",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+        "published_at": "2026-12-23 15:01",
+        "category": "Clinical Trials & R&D"
+    },
+    {
         "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
@@ -175,13 +203,6 @@
         "category": "Gene Editing & CRISPR"
     },
     {
-        "title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
-        "published_at": "2026-12-21 15:41",
-        "category": "Clinical Trials"
-    },
-    {
         "title": "Congress passes year-end healthcare bill benefiting biosimilars and generics",
         "source": "Endpoints News",
         "url": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
@@ -203,13 +224,6 @@
         "category": "Mergers & Acquisitions"
     },
     {
-        "title": "Senate passes healthcare package in Congress’ final hours",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
-        "published_at": "2026-12-21 14:35",
-        "category": "Clinical Trials & R&D"
-    },
-    {
         "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
         "source": "Endpoints News",
         "url": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
@@ -221,20 +235,6 @@
         "source": "Endpoints News",
         "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
         "published_at": "2026-12-21 12:12",
-        "category": "FDA & Regulatory"
-    },
-    {
-        "title": "Novartis’ ianalumab fails as frontline therapy for immune blood disorder",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/",
-        "published_at": "2026-12-21 12:09",
-        "category": "Clinical Trials"
-    },
-    {
-        "title": "FDA rejects Camurus’ acromegaly drug for the third time",
-        "source": "Endpoints News",
-        "url": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
-        "published_at": "2026-12-21 11:57",
         "category": "FDA & Regulatory"
     }
 ]
